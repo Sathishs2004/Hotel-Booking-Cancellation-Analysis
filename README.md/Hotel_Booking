@@ -1,0 +1,67 @@
+# Empty Rooms After Booking – Hotel Booking Cancellation Analysis
+
+## Project Overview
+
+This project analyzes hotel booking data to understand cancellation patterns, seasonal demand and room pricing.
+
+The analysis is conducted for a fictional hotel company called StayLuxe Hotels, which operates City Hotels and Resort Hotels.
+
+## Business Objectives
+
+- Analyze hotel booking cancellation rates.
+- Identify high-risk booking segments.
+- Understand the relationship between lead time and cancellations.
+- Analyze monthly booking demand and ADR.
+- Identify factors associated with room pricing.
+- Provide data-driven business recommendations.
+
+## Dataset
+
+- Dataset: Hotel Booking Demand
+- Records: Approximately 119,390 bookings
+- Period: 2015–2017
+- Hotels: City Hotel and Resort Hotel
+
+## Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- SciPy
+- Statsmodels
+- Jupyter Notebook
+
+## Project Workflow
+
+1. Data Loading and Inspection
+2. Data Cleaning and Preprocessing
+3. Exploratory Data Analysis
+4. Conditional Probability
+5. Hypothesis Testing
+6. Time Series Analysis
+7. Correlation Analysis
+8. Linear Regression
+9. Business Insights and Recommendations
+
+## Key Business Questions
+
+1. What is the cancellation rate for each hotel?
+2. Which booking categories have higher cancellation probabilities?
+3. Is lead time significantly different between cancelled and non-cancelled bookings?
+4. Is cancellation associated with deposit type?
+5. How do monthly bookings and ADR change?
+6. Which numerical variables are associated with ADR?
+7. How do month, stay length, guests and hotel type explain ADR?
+
+## Project Structure
+
+- data/: Raw and cleaned datasets
+- notebooks/: Data analysis notebook
+- src/: Reusable Python functions
+- reports/: Findings and visualizations
+
+## Conclusion
+
+This project uses exploratory data analysis and statistical techniques to understand hotel booking cancellation patterns and support evidence-based decisions on deposits, demand management and pricing.
